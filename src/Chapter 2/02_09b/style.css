@@ -27,7 +27,13 @@ img {
 .content h1 {
   background: url("../../assets/images/red-berries.jpg");
   background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-clip: text;
+  color: transparent;
   font-size: 4rem;
   padding: 2rem;
   text-align: center;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
