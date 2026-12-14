@@ -20,4 +20,5 @@ img {
 }
 
 .content img {
+  clip-path: ellipse(45% 50% at 50% 50%);
 }
