@@ -11,20 +11,25 @@ img {
 .container {
   align-items: center;
   display: flex;
-  height: 100vh;
+  flex-wrap: wrap;
+  gap: 2rem;
   justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  box-sizing: border-box;
 }
-
 .card {
   border: 3px solid hotpink;
   border-radius: 1rem;
-  width: 40vw;
+  flex: 1 1 20rem;
+  max-width: 25rem;
+  overflow: hidden;
+  margin: 0;
 }
-
 .image {
-  height: inherit;
+  height: 100%;
   object-fit: cover;
-  width: inherit;
+  width: 100%;
 }
 
 figcaption {
@@ -32,5 +37,7 @@ figcaption {
 }
 
 .ratio-box {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
   width: 100%;
 }
