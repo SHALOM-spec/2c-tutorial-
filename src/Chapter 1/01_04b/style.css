@@ -23,6 +23,9 @@ img {
   height: 60vh;
   justify-content: center;
   width: 75vw;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 .content h1 {
