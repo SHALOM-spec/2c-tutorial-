@@ -20,4 +20,12 @@ img {
   width: 50vw;
 }
 
-.content img {}
+.svg-filters {
+  height: 0;
+  position: absolute;
+  width: 0;
+}
+
+.content img {
+  filter: url("#warm-filter");
+}
